@@ -96,7 +96,7 @@ https://github.com/lucascordeirosoares972-debug/Python-Elevador
 
 Lógica de Programação com Python
 
-Prof.ª Maristela
+Prof.ª Maristela @maristelaoliveira
 
 Senac DF – Análise e Desenvolvimento de Sistemas
 
