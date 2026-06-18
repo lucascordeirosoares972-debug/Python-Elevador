@@ -7,7 +7,7 @@
 
 * Lucas Cordeiro Soares
 * Kaylla Kristiny Nascimento De Macedo
-* Maria Heloísa
+* Maria Heloísa Saturnina Silva
 * Saulo Rodrigues Costa Filho
 
 **Observação:**
